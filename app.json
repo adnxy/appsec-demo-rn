@@ -7,7 +7,12 @@
     "userInterfaceStyle": "light",
     "ios": {
       "bundleIdentifier": "com.ledgerly.app",
-      "supportsTablet": false
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
     },
     "android": {
       "package": "com.ledgerly.app"
